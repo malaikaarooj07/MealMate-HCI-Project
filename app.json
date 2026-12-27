@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "MealMate",
+    "slug": "mealmate-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#F8F5EE",
+    "splash": {
+      "backgroundColor": "#1F4132",
+      "resizeMode": "contain"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#1F4132"
+      }
+    }
+  }
+}
