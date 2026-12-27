@@ -1,0 +1,6 @@
+{
+  "name": "MealMate",
+  "description": "Recipe sharing, weekly meal planning, and smart grocery lists for home cooks — web platform and mobile app.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
